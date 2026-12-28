@@ -25,7 +25,7 @@
 
 ### [깨우랑](https://github.com/Sleep-Reaper/KkaeU-rang)
 
-졸음이 오면 운전자를 깨우고 쉼터까지 안내하는 차량용 안드로이드 앱 · 팀 프로젝트 · 2026.11
+졸음이 오면 운전자를 깨우고 쉼터까지 안내하는 차량용 안드로이드 앱 · 4인 팀 · 2026.11
 
 - 맡은 일: 음성 경고와 대답 인식(TTS·STT), 홈·경보·주행 로그·주행 리포트 화면
 - [시연 영상](https://youtu.be/aj4swLILkNE)
@@ -34,42 +34,63 @@
 
 ## 게임
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/screens/spooky-tetris.jpg" width="100%" alt="Spooky Tetris 캐릭터 선택 화면. 인형사와 미라가 마주 보고 있다">
+
 ### [Spooky Tetris](https://cw-yi.itch.io/spookytetris)
 
-캐릭터 스킬로 겨루는 대전 테트리스. 브라우저에서 바로 할 수 있습니다 · 팀 프로젝트 · 2026.08 리뉴얼
+캐릭터 스킬로 겨루는 대전 테트리스 · 5인 팀(리뉴얼 3인 팀) · 2026.08 리뉴얼
 
-- 맡은 일: 온라인 대전(Photon PUN 2에서 Fusion 2로 이전), 로비와 매칭, 캐릭터 스킬과 연출, 한 화면 2인 대전
-- 기술: Unity, C#, Photon Fusion 2
-- [트레일러](https://youtu.be/xb6Am_lQOvM) · [2024년 원작 코드](https://github.com/CW-YI/SpookyTetris)(세종대 컴퓨터공학과·소프트웨어학과 연합 학술제 3등)
+- 온라인 대전과 매칭, 캐릭터 스킬과 연출
+- Unity, C#, Photon Fusion 2
+- [플레이](https://cw-yi.itch.io/spookytetris) · [트레일러](https://youtu.be/xb6Am_lQOvM) · [2024년 원작](https://github.com/CW-YI/SpookyTetris)(학술제 3등)
 
----
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/screens/one-more-shot.jpg" width="100%" alt="One More Shot 플레이 화면. 주점에서 엘프 손님에게 술을 내고 있다">
 
 ### [One More Shot](https://cw-yi.github.io/NHNHakerton/)
 
-손님의 말을 듣고 취향에 맞는 술을 만드는 주점 게임. 브라우저에서 바로 할 수 있습니다 · 팀 프로젝트 · 2026.08
+손님의 취향에 맞는 술을 만드는 주점 게임 · 3인 팀 · 2026.08
 
-- 맡은 일: 만족도 계산, 온도·셰이커 미니게임, 튜토리얼, 시작 화면과 제조 화면 UI, 자동 배포
-- 기술: JavaScript
-- [코드](https://github.com/CW-YI/NHNHakerton) · [소개 영상](https://www.youtube.com/watch?v=MqP0KCDen1g)
+- 만족도 계산, 미니게임, 튜토리얼, UI
+- JavaScript
+- [플레이](https://cw-yi.github.io/NHNHakerton/) · [코드](https://github.com/CW-YI/NHNHakerton) · [영상](https://www.youtube.com/watch?v=MqP0KCDen1g)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/screens/life-is-maple.jpg" width="100%" alt="Life Is Maple 타이틀 이미지. 주사위와 캐릭터가 보드 위에 있다">
 
 ### [Life Is Maple](https://github.com/2026-MapleStory-Hackathon-Life-Is-Game/-Life-Is-Maple-)
 
-주사위를 굴려 메이플 세계를 여행하는 턴제 보드게임 · 팀 프로젝트 · 2026 메이플스토리 해커톤
+주사위로 메이플 세계를 여행하는 보드게임 · 5인 팀 · 2026 메이플스토리 해커톤
 
-- 맡은 일: 사냥·마을·불행·보스 이벤트 타일, 길드와 연애 시스템, 대사와 보상의 데이터 테이블화, 오프닝과 엔딩 연출
-- 기술: MapleStory Worlds, mLua
-- [내 커밋 보기](https://github.com/2026-MapleStory-Hackathon-Life-Is-Game/-Life-Is-Maple-/commits/feat/tile-events?author=CW-YI)
+- 이벤트 타일, 길드와 연애 시스템, 엔딩 연출
+- MapleStory Worlds, mLua
+- [내 커밋](https://github.com/2026-MapleStory-Hackathon-Life-Is-Game/-Life-Is-Maple-/commits/feat/tile-events?author=CW-YI)
 
----
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/screens/in-the-mirror.jpg" width="100%" alt="In The Mirror 플레이 화면. 숲속에서 주인공이 빛나는 거울 앞에 서 있다">
 
 ### In The Mirror
 
-세종대 게임 제작 동아리 판도라큐브에서 함께 만드는 2D 게임 · 2024.07부터, 2026년 11월 기준 개발 중 · 코드 비공개
+퍼즐 액션 스토리 2D 게임 · 7인 팀
 
-- 참여한 일: 보스 패턴, 적 행동, 카메라 연출, 대화 시스템, 스테이지 기믹과 튜토리얼
-- 기술: Unity, C#
+- 보스 패턴, 카메라 연출, 대화 시스템에 참여
+- Unity, C# · 코드 비공개
+
+</td>
+</tr>
+</table>
 
 <!--
 관리: CW-YI
